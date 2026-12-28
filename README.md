@@ -1,13 +1,8 @@
-# Parlot – Language Learning Platform
-
-![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-
+# Parlot: Language Learning Platform
 
 This project is a web platform called **Parlot**, designed for online language learning.  
 It was developed as part of an academic assignment together with classmates,  
 using modern technologies such as **Java**, **Spring Boot**, and **Maven**.
-
----
 
 ## Main Features
 
@@ -17,8 +12,6 @@ using modern technologies such as **Java**, **Spring Boot**, and **Maven**.
 - Basic authentication and access control
 - Structured interface with clear routing
 
----
-
 ## Technologies Used
 
 - Java 17
@@ -27,8 +20,6 @@ using modern technologies such as **Java**, **Spring Boot**, and **Maven**.
 - Thymeleaf (if applicable)
 - H2 / MySQL (depending on configuration)
 - HTML / CSS
-
----
 
 ## Local Installation
 
@@ -53,5 +44,3 @@ using modern technologies such as **Java**, **Spring Boot**, and **Maven**.
 3. **Open your browser and go to:**
 
    http://localhost:8080
-
-   

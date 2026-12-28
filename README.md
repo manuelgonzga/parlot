@@ -1,5 +1,8 @@
 # Parlot – Language Learning Platform
 
+![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+
+
 This project is a web platform called **Parlot**, designed for online language learning.  
 It was developed as part of an academic assignment together with classmates,  
 using modern technologies such as **Java**, **Spring Boot**, and **Maven**.
